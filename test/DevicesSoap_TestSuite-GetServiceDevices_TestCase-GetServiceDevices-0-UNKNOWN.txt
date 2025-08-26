@@ -1,0 +1,100 @@
+Status: UNKNOWN
+Time Taken: 555
+Size: 1337
+Timestamp: Wed Jan 22 12:50:21 EST 2025
+TestStep: GetServiceDevices
+
+----------------- Messages ------------------------------
+
+----------------- Properties ------------------------------
+Endpoint: https://wws.iamwebbing.com/Devices.asmx
+Encoding: UTF-8
+
+---------------- Request ---------------------------
+Request Headers: SOAPAction : "http://wws.iamwebbing.com/GetServiceDevices"
+Connection : Keep-Alive
+User-Agent : Apache-HttpClient/4.5.5 (Java/23.0.1)
+Host : wws.iamwebbing.com
+Accept-Encoding : gzip,deflate
+Content-Length : 987
+Content-Type : text/xml;charset=UTF-8
+
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:wws="http://wws.iamwebbing.com/">
+   <soapenv:Header>
+      <wws:Credentials>
+         <!--Optional:-->
+         <wws:Username>simplecom_api</wws:Username>
+         <!--Optional:-->
+         <wws:Password>sKp7RFrKXPzP</wws:Password>
+         <!--Optional:-->
+         <wws:WSKey>EwdSHpVBDpbIpWfUf3HOljO+eJA=</wws:WSKey>
+      </wws:Credentials>
+   </soapenv:Header>
+   <soapenv:Body>
+      <wws:GetServiceDevices>
+         <!--Optional:-->
+         <wws:GetServiceDevicesRequest>
+            <!--Optional:-->
+            <wws:AccountID>317771</wws:AccountID>
+            <wws:PaginationRequest>
+               <!--Optional:-->
+               <wws:PageSize>1000</wws:PageSize>
+               <!--Optional:-->
+               <wws:PageNumber>1</wws:PageNumber>
+            </wws:PaginationRequest>
+         </wws:GetServiceDevicesRequest>
+      </wws:GetServiceDevices>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+---------------- Response --------------------------
+Response Headers: Transfer-Encoding : chunked
+Cache-Control : private, max-age=0
+Connection : keep-alive
+#status# : HTTP/1.1 200 OK
+Date : Wed, 22 Jan 2025 17:50:21 GMT
+Content-Type : text/xml; charset=utf-8
+
+
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+   <soap:Body>
+      <GetServiceDevicesResponse xmlns="http://wws.iamwebbing.com/">
+         <GetServiceDevicesResult>
+            <Success>true</Success>
+            <ResponseCode>0</ResponseCode>
+            <ResponseDescription/>
+            <PaginationResponse>
+               <PageSize>1000</PageSize>
+               <PageNumber>1</PageNumber>
+               <TotalRecords>1</TotalRecords>
+               <TotalPages>1</TotalPages>
+            </PaginationResponse>
+            <ServiceDevices>
+               <ServiceDeviceRecord>
+                  <IMEI>863458060798226</IMEI>
+                  <Serial>RK69135478</Serial>
+                  <DeviceTypeID>3</DeviceTypeID>
+                  <DeviceTypeName>WS - Single SIM</DeviceTypeName>
+                  <SSID>5GHotspot_10747M</SSID>
+                  <ProductID>10906</ProductID>
+                  <ProductName>Business Unlimited - Zone EU, 1-4 (AT&amp;T)SimpleCom</ProductName>
+                  <StatusID>3</StatusID>
+                  <StatusName>Active</StatusName>
+                  <OrderID>13867832</OrderID>
+                  <ServiceDeviceID>15408980</ServiceDeviceID>
+                  <AssignmentID>15282091</AssignmentID>
+                  <BranchID>55312</BranchID>
+                  <BranchName>SimpleCom</BranchName>
+                  <AccountID>317771</AccountID>
+                  <AccountName>Brian McKeo</AccountName>
+                  <UsageControlID>0</UsageControlID>
+                  <MSISDN>852197102146366</MSISDN>
+                  <ApnID>0</ApnID>
+                  <ApnName/>
+               </ServiceDeviceRecord>
+            </ServiceDevices>
+         </GetServiceDevicesResult>
+      </GetServiceDevicesResponse>
+   </soap:Body>
+</soap:Envelope>
